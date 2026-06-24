@@ -1,0 +1,30 @@
+#include<stdio.h>
+int main (){
+    int i,j,n;
+    int arr[100];
+    printf("enter size of array: ");
+    scanf("%d",&n);
+    printf("enetr element in array: ");
+    for(i=0;i<n;i++)
+    {
+        scanf("%d",&arr[i]);
+    }
+    //comment: sorting in descending order
+    for(i=0;i<n-1;i++){
+        for(j=0;j<n-1;j++){
+            if(arr[j]<arr[j+1]){
+                int temp=arr[j];
+                arr[j]=arr[j+1];
+                arr[j+1]=temp;
+
+            }
+        }
+    }
+    printf("\n");
+    printf("sorted array: ");
+    for(i=0;i<n;i++){
+       printf("%d\n",arr[i]);
+       }
+    return 0;
+    
+}
